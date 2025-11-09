@@ -1,0 +1,712 @@
+Category,Type,FireMode,Name,Owned,Mastered
+Primary,Arm-Cannon,Auto,Shedu,False,False
+Primary,Arm-Cannon,Auto / Burst,Bubonico,False,False
+Primary,Bow,Charge,Cernos,False,False
+Primary,Bow,Charge,Cernos Prime,False,False
+Primary,Bow,Charge,Cinta,False,False
+Primary,Bow,Charge,Daikyu,False,False
+Primary,Bow,Charge,Daikyu Prime,False,False
+Primary,Bow,Charge,Dread,False,False
+Primary,Bow,Charge,Evensong,False,False
+Primary,Bow,Charge,Kuva Bramma,False,False
+Primary,Bow,Charge,Lenz,False,False
+Primary,Bow,Charge,MK1-Paris,False,False
+Primary,Bow,Charge,Mutalist Cernos,False,False
+Primary,Bow,Charge,Nataruk,False,False
+Primary,Bow,Charge,Paris,False,False
+Primary,Bow,Charge,Paris Prime,False,False
+Primary,Bow,Charge,Prisma Lenz,False,False
+Primary,Bow,Charge,Proboscis Cernos,False,False
+Primary,Bow,Charge,Rakta Cernos,False,False
+Primary,Crossbow,Auto,Attica,False,False
+Primary,Crossbow,Auto,Zhuge,False,False
+Primary,Crossbow,Auto,Zhuge Prime,False,False
+Primary,Crossbow,Semi / Mag Burst,Nagantaka,False,False
+Primary,Crossbow,Semi / Mag Burst,Nagantaka Prime,False,False
+Primary,Exalted Weapon,Charge,Artemis Bow,False,False
+Primary,Exalted Weapon,Charge,Artemis Bow Prime,False,False
+Primary,Exalted Weapon,Held,Lizzie,False,False
+Primary,Exalted Weapon,Semi-Auto,Neutralizer,False,False
+Primary,Launcher,Active,Carmine Penta,False,False
+Primary,Launcher,Active,Penta,False,False
+Primary,Launcher,Active,Secura Penta,False,False
+Primary,Launcher,Auto,Tenet Envoy,False,False
+Primary,Launcher,Charge,Ogris,False,False
+Primary,Launcher,Semi-Auto,Kuva Ogris,False,False
+Primary,Launcher,Semi-Auto,Kuva Tonkor,False,False
+Primary,Launcher,Semi-Auto,Kuva Zarr,False,False
+Primary,Launcher,Semi-Auto,Tonkor,False,False
+Primary,Launcher,Semi-Auto,Torid,False,False
+Primary,Launcher,Semi-Auto,Zarr,False,False
+Primary,Rifle,Active,Simulor,False,False
+Primary,Rifle,Active,Synoid Simulor,False,False
+Primary,Rifle,Auto,AX-52,False,False
+Primary,Rifle,Auto,Acceltra,False,False
+Primary,Rifle,Auto,Acceltra Prime,False,False
+Primary,Rifle,Auto,Baza,False,False
+Primary,Rifle,Auto,Baza Prime,False,False
+Primary,Rifle,Auto,Boltor,False,False
+Primary,Rifle,Auto,Boltor Prime,False,False
+Primary,Rifle,Auto,Braton,False,False
+Primary,Rifle,Auto,Braton Prime,False,False
+Primary,Rifle,Auto,Braton Vandal,False,False
+Primary,Rifle,Auto,Dera,False,False
+Primary,Rifle,Auto,Dera Vandal,False,False
+Primary,Rifle,Auto,Gotva Prime,False,False
+Primary,Rifle,Auto,Grakata,False,False
+Primary,Rifle,Auto,Karak,False,False
+Primary,Rifle,Auto,Karak Wraith,False,False
+Primary,Rifle,Auto,Kuva Karak,False,False
+Primary,Rifle,Auto,MK1-Braton,False,False
+Primary,Rifle,Auto,Prisma Grakata,False,False
+Primary,Rifle,Auto,Prisma Tetra,False,False
+Primary,Rifle,Auto,Reconifex,False,False
+Primary,Rifle,Auto,Telos Boltor,False,False
+Primary,Rifle,Auto,Tenet Flux Rifle,False,False
+Primary,Rifle,Auto,Tetra,False,False
+Primary,Rifle,Auto / Active,Alternox,False,False
+Primary,Rifle,Auto / Burst,Kuva Quartakk,False,False
+Primary,Rifle,Auto / Charge,Aeolak,False,False
+Primary,Rifle,Auto / Charge,Ambassador,False,False
+Primary,Rifle,Auto / Charge,EFV-5 Jupiter,False,False
+Primary,Rifle,Auto / Charge,Quellor,False,False
+Primary,Rifle,Auto / Charge,Stahlta,False,False
+Primary,Rifle,Auto / Held,Basmu,False,False
+Primary,Rifle,Auto / Held,Panthera,False,False
+Primary,Rifle,Auto / Held,Panthera Prime,False,False
+Primary,Rifle,Auto / Semi,Argonak,False,False
+Primary,Rifle,Auto / Semi,Buzlok,False,False
+Primary,Rifle,Auto / Semi,Fulmin,False,False
+Primary,Rifle,Auto / Semi,Fulmin Prime,False,False
+Primary,Rifle,Auto / Semi,Mutalist Quanta,False,False
+Primary,Rifle,Auto / Semi,Phenmor,False,False
+Primary,Rifle,Auto / Semi,Stradavar,False,False
+Primary,Rifle,Auto / Semi,Stradavar Prime,False,False
+Primary,Rifle,Auto / Semi,Tenet Tetra,False,False
+Primary,Rifle,Auto / Semi,Trumna,False,False
+Primary,Rifle,Auto / Semi,Trumna Prime,False,False
+Primary,Rifle,Auto / Semi,Zenith,False,False
+Primary,Rifle,Auto Burst / Charge,Battacor,False,False
+Primary,Rifle,Auto-Spool,Gorgon,False,False
+Primary,Rifle,Auto-Spool,Gorgon Wraith,False,False
+Primary,Rifle,Auto-Spool,Prisma Gorgon,False,False
+Primary,Rifle,Auto-Spool,Soma,False,False
+Primary,Rifle,Auto-Spool,Soma Prime,False,False
+Primary,Rifle,Auto-Spool,Supra,False,False
+Primary,Rifle,Auto-Spool,Supra Vandal,False,False
+Primary,Rifle,Auto-Spool / Charge,Tenora,False,False
+Primary,Rifle,Auto-Spool / Charge,Tenora Prime,False,False
+Primary,Rifle,Burst,Burston,False,False
+Primary,Rifle,Burst,Burston Prime,False,False
+Primary,Rifle,Burst,Coda Hema,False,False
+Primary,Rifle,Burst,Dex Sybaris,False,False
+Primary,Rifle,Burst,Hema,False,False
+Primary,Rifle,Burst,Paracyst,False,False
+Primary,Rifle,Burst,Quartakk,False,False
+Primary,Rifle,Burst,Sybaris,False,False
+Primary,Rifle,Burst,Sybaris Prime,False,False
+Primary,Rifle,Burst,Thornbak,False,False
+Primary,Rifle,Burst,Tiberon,False,False
+Primary,Rifle,Burst / Charge,Higasa,False,False
+Primary,Rifle,Burst / Semi,Harpak,False,False
+Primary,Rifle,Burst / Semi,Hind,False,False
+Primary,Rifle,Burst / Semi / Auto,Kuva Hind,False,False
+Primary,Rifle,Burst / Semi / Auto,Tiberon Prime,False,False
+Primary,Rifle,Charge,Miter,False,False
+Primary,Rifle,Charge,Opticor,False,False
+Primary,Rifle,Charge,Opticor Vandal,False,False
+Primary,Rifle,Held,Amprex,False,False
+Primary,Rifle,Held,Coda Synapse,False,False
+Primary,Rifle,Held,Flux Rifle,False,False
+Primary,Rifle,Held,Glaxion,False,False
+Primary,Rifle,Held,Glaxion Vandal,False,False
+Primary,Rifle,Held,Ignis,False,False
+Primary,Rifle,Held,Ignis Wraith,False,False
+Primary,Rifle,Held,Synapse,False,False
+Primary,Rifle,Held,Tenet Glaxion,False,False
+Primary,Rifle,Held / Semi,Quanta,False,False
+Primary,Rifle,Held / Semi,Quanta Vandal,False,False
+Primary,Rifle,Semi-Auto,Grinlok,False,False
+Primary,Rifle,Semi-Auto,Kuva Chakkhurr,False,False
+Primary,Rifle,Semi-Auto,Latron,False,False
+Primary,Rifle,Semi-Auto,Latron Prime,False,False
+Primary,Rifle,Semi-Auto,Latron Wraith,False,False
+Primary,Rifle,Semi-Auto,Prisma Grinlok,False,False
+Primary,Rifle,Semi-Auto,Purgator 1,False,False
+Primary,Rifle,Semi-Auto,Veldt,False,False
+Primary,Shotgun,Auto,Astilla,False,False
+Primary,Shotgun,Auto,Astilla Prime,False,False
+Primary,Shotgun,Auto,Boar,False,False
+Primary,Shotgun,Auto,Boar Prime,False,False
+Primary,Shotgun,Auto,Kuva Sobek,False,False
+Primary,Shotgun,Auto,Sobek,False,False
+Primary,Shotgun,Auto / Semi,Cedo,False,False
+Primary,Shotgun,Auto / Semi,Cedo Prime,False,False
+Primary,Shotgun,Auto / Semi,Felarx,False,False
+Primary,Shotgun,Auto-Spool,Kohm,False,False
+Primary,Shotgun,Auto-Spool,Kuva Kohm,False,False
+Primary,Shotgun,Charge,Drakgoon,False,False
+Primary,Shotgun,Charge,Kuva Drakgoon,False,False
+Primary,Shotgun,Duplex,Sancti Tigris,False,False
+Primary,Shotgun,Duplex,Tigris,False,False
+Primary,Shotgun,Duplex,Tigris Prime,False,False
+Primary,Shotgun,Held,Convectrix,False,False
+Primary,Shotgun,Held,Phage,False,False
+Primary,Shotgun,Held / Charge,Phantasma,False,False
+Primary,Shotgun,Held / Charge,Phantasma Prime,False,False
+Primary,Shotgun,Semi-Auto,Arca Plasmor,False,False
+Primary,Shotgun,Semi-Auto,Coda Bassocyst,False,False
+Primary,Shotgun,Semi-Auto,Corinth,False,False
+Primary,Shotgun,Semi-Auto,Corinth Prime,False,False
+Primary,Shotgun,Semi-Auto,Exergis,False,False
+Primary,Shotgun,Semi-Auto,Hek,False,False
+Primary,Shotgun,Semi-Auto,Kuva Hek,False,False
+Primary,Shotgun,Semi-Auto,MK1-Strun,False,False
+Primary,Shotgun,Semi-Auto,Rauta,False,False
+Primary,Shotgun,Semi-Auto,Steflos,False,False
+Primary,Shotgun,Semi-Auto,Strun,False,False
+Primary,Shotgun,Semi-Auto,Strun Prime,False,False
+Primary,Shotgun,Semi-Auto,Strun Wraith,False,False
+Primary,Shotgun,Semi-Auto,Tenet Arca Plasmor,False,False
+Primary,Shotgun,Semi-Auto,Vaykor Hek,False,False
+Primary,Sniper Rifle,Burst,Perigale,False,False
+Primary,Sniper Rifle,Charge,Lanka,False,False
+Primary,Sniper Rifle,Charge,Vadarya Prime,False,False
+Primary,Sniper Rifle,Semi-Auto,Coda Sporothrix,False,False
+Primary,Sniper Rifle,Semi-Auto,Komorex,False,False
+Primary,Sniper Rifle,Semi-Auto,Rubico,False,False
+Primary,Sniper Rifle,Semi-Auto,Rubico Prime,False,False
+Primary,Sniper Rifle,Semi-Auto,Snipetron,False,False
+Primary,Sniper Rifle,Semi-Auto,Snipetron Vandal,False,False
+Primary,Sniper Rifle,Semi-Auto,Sporothrix,False,False
+Primary,Sniper Rifle,Semi-Auto,Vectis,False,False
+Primary,Sniper Rifle,Semi-Auto,Vectis Prime,False,False
+Primary,Sniper Rifle,Semi-Auto,Vulkar,False,False
+Primary,Sniper Rifle,Semi-Auto,Vulkar Wraith,False,False
+Primary,Speargun,Auto,Scourge,False,False
+Primary,Speargun,Auto,Scourge Prime,False,False
+Primary,Speargun,Auto Charge,Javlok,False,False
+Primary,Speargun,Charge,Ferrox,False,False
+Primary,Speargun,Charged Auto,Tenet Ferrox,False,False
+Primary,Speargun,Semi-Auto,Afentis,False,False
+Secondary,Crossbow,Burst / Charge,Ballistica,False,False
+Secondary,Crossbow,Burst / Charge,Rakta Ballistica,False,False
+Secondary,Crossbow,Charge,Ballistica Prime,False,False
+Secondary,Dual Pistols,Auto,Afuris,False,False
+Secondary,Dual Pistols,Auto,Afuris Prime,False,False
+Secondary,Dual Pistols,Auto,Akstiletto,False,False
+Secondary,Dual Pistols,Auto,Akstiletto Prime,False,False
+Secondary,Dual Pistols,Auto,Akzani,False,False
+Secondary,Dual Pistols,Auto,Dex Furis,False,False
+Secondary,Dual Pistols,Auto,Dual Cestra,False,False
+Secondary,Dual Pistols,Auto,Dual Coda Torxica,False,False
+Secondary,Dual Pistols,Auto,Kuva Twin Stubbas,False,False
+Secondary,Dual Pistols,Auto,Prisma Twin Gremlins,False,False
+Secondary,Dual Pistols,Auto,Twin Grakatas,False,False
+Secondary,Dual Pistols,Auto,Twin Gremlins,False,False
+Secondary,Dual Pistols,Auto,Twin Vipers,False,False
+Secondary,Dual Pistols,Auto,Twin Vipers Wraith,False,False
+Secondary,Dual Pistols,Auto / Burst,Tenet Diplos,False,False
+Secondary,Dual Pistols,Auto-Spool,Aksomati,False,False
+Secondary,Dual Pistols,Auto-Spool,Aksomati Prime,False,False
+Secondary,Dual Pistols,Auto-Spool,Secura Dual Cestra,False,False
+Secondary,Dual Pistols,Burst,Akarius,False,False
+Secondary,Dual Pistols,Burst,Akarius Prime,False,False
+Secondary,Dual Pistols,Burst,Akjagara,False,False
+Secondary,Dual Pistols,Burst,Akjagara Prime,False,False
+Secondary,Dual Pistols,Semi-Auto,Akbolto,False,False
+Secondary,Dual Pistols,Semi-Auto,Akbolto Prime,False,False
+Secondary,Dual Pistols,Semi-Auto,Aklato,False,False
+Secondary,Dual Pistols,Semi-Auto,Aklex,False,False
+Secondary,Dual Pistols,Semi-Auto,Aklex Prime,False,False
+Secondary,Dual Pistols,Semi-Auto,Akmagnus,False,False
+Secondary,Dual Pistols,Semi-Auto,Akmagnus Prime,False,False
+Secondary,Dual Pistols,Semi-Auto,Akvasto,False,False
+Secondary,Dual Pistols,Semi-Auto,Akvasto Prime,False,False
+Secondary,Dual Pistols,Semi-Auto,Dual Toxocyst,False,False
+Secondary,Dual Pistols,Semi-Auto,Telos Akbolto,False,False
+Secondary,Dual Shotguns,Auto-Spool,Twin Kohmak,False,False
+Secondary,Dual Shotguns,Semi-Auto,Akbronco,False,False
+Secondary,Dual Shotguns,Semi-Auto,Akbronco Prime,False,False
+Secondary,Dual Shotguns,Semi-Auto,Twin Rogga,False,False
+Secondary,Exalted Weapon,Auto,Dex Pixia,False,False
+Secondary,Exalted Weapon,Auto,Dex Pixia Prime,False,False
+Secondary,Exalted Weapon,Auto,Glory,False,False
+Secondary,Exalted Weapon,Auto,Noctua,False,False
+Secondary,Exalted Weapon,Auto,Regulators,False,False
+Secondary,Exalted Weapon,Auto,Regulators Prime,False,False
+Secondary,Exalted Weapon,Charge,Balefire Charger,False,False
+Secondary,Exalted Weapon,Charge,Balefire Charger Prime,False,False
+Secondary,Pistol,Auto,Azima,False,False
+Secondary,Pistol,Auto,Cestra,False,False
+Secondary,Pistol,Auto,Furis,False,False
+Secondary,Pistol,Auto,Hystrix,False,False
+Secondary,Pistol,Auto,Hystrix Prime,False,False
+Secondary,Pistol,Auto,Knell,False,False
+Secondary,Pistol,Auto,Knell Prime,False,False
+Secondary,Pistol,Auto,Kompressa,False,False
+Secondary,Pistol,Auto,Kompressa Prime,False,False
+Secondary,Pistol,Auto,MK1-Furis,False,False
+Secondary,Pistol,Auto,Onos,False,False
+Secondary,Pistol,Auto,Riot-848,False,False
+Secondary,Pistol,Auto,Stubba,False,False
+Secondary,Pistol,Auto,Velox,False,False
+Secondary,Pistol,Auto,Velox Prime,False,False
+Secondary,Pistol,Auto,Viper,False,False
+Secondary,Pistol,Auto,Viper Wraith,False,False
+Secondary,Pistol,Auto / Burst,Quatz,False,False
+Secondary,Pistol,Auto / Charge,Stug,False,False
+Secondary,Pistol,Auto / Mag Burst,Athodai,False,False
+Secondary,Pistol,Auto / Mag Burst,Cyanex,False,False
+Secondary,Pistol,Burst,Kraken,False,False
+Secondary,Pistol,Burst,Sepulcrum,False,False
+Secondary,Pistol,Burst,Sicarus,False,False
+Secondary,Pistol,Burst,Sicarus Prime,False,False
+Secondary,Pistol,Burst / Mag Burst,Kuva Kraken,False,False
+Secondary,Pistol,Charge,Angstrum,False,False
+Secondary,Pistol,Charge,Prisma Angstrum,False,False
+Secondary,Pistol,Duplex,Zylok,False,False
+Secondary,Pistol,Duplex,Zylok Prime,False,False
+Secondary,Pistol,Held,Atomos,False,False
+Secondary,Pistol,Held,Catabolyst,False,False
+Secondary,Pistol,Held,Coda Catabolyst,False,False
+Secondary,Pistol,Held,Cycron,False,False
+Secondary,Pistol,Held,Embolist,False,False
+Secondary,Pistol,Held,Gammacor,False,False
+Secondary,Pistol,Held,Kuva Nukor,False,False
+Secondary,Pistol,Held,Nukor,False,False
+Secondary,Pistol,Held,Ocucor,False,False
+Secondary,Pistol,Held,Spectra,False,False
+Secondary,Pistol,Held,Spectra Vandal,False,False
+Secondary,Pistol,Held,Synoid Gammacor,False,False
+Secondary,Pistol,Held,Tenet Cycron,False,False
+Secondary,Pistol,Semi / Auto,Laetum,False,False
+Secondary,Pistol,Semi / Charge,Epitaph,False,False
+Secondary,Pistol,Semi / Charge,Epitaph Prime,False,False
+Secondary,Pistol,Semi / Charge,Tenet Plinx,False,False
+Secondary,Pistol,Semi-Auto,Acrid,False,False
+Secondary,Pistol,Semi-Auto,Arca Scisco,False,False
+Secondary,Pistol,Semi-Auto,Bolto,False,False
+Secondary,Pistol,Semi-Auto,Coda Tysis,False,False
+Secondary,Pistol,Semi-Auto,EFV-8 Mars,False,False
+Secondary,Pistol,Semi-Auto,Kulstar,False,False
+Secondary,Pistol,Semi-Auto,Kuva Seer,False,False
+Secondary,Pistol,Semi-Auto,Lato,False,False
+Secondary,Pistol,Semi-Auto,Lato Prime,False,False
+Secondary,Pistol,Semi-Auto,Lato Vandal,False,False
+Secondary,Pistol,Semi-Auto,Lex,False,False
+Secondary,Pistol,Semi-Auto,Lex Prime,False,False
+Secondary,Pistol,Semi-Auto,Magnus,False,False
+Secondary,Pistol,Semi-Auto,Magnus Prime,False,False
+Secondary,Pistol,Semi-Auto,Marelok,False,False
+Secondary,Pistol,Semi-Auto,Plinx,False,False
+Secondary,Pistol,Semi-Auto,Seer,False,False
+Secondary,Pistol,Semi-Auto,Sonicor,False,False
+Secondary,Pistol,Semi-Auto,Tenet Spirex,False,False
+Secondary,Pistol,Semi-Auto,Tysis,False,False
+Secondary,Pistol,Semi-Auto,Vasto,False,False
+Secondary,Pistol,Semi-Auto,Vasto Prime,False,False
+Secondary,Pistol,Semi-Auto,Vaykor Marelok,False,False
+Secondary,Pistol,Semi-Auto,Vesper 77,False,False
+Secondary,Pistol,Semi-Auto,Zakti,False,False
+Secondary,Pistol,Semi-Auto,Zakti Prime,False,False
+Secondary,Pistol,Semi-Auto,Zymos,False,False
+Secondary,Pistol,Semi-Auto / Mag Burst,Pandero,False,False
+Secondary,Pistol,Semi-Auto / Mag Burst,Pandero Prime,False,False
+Secondary,Shotgun Sidearm,Auto,Pyrana,False,False
+Secondary,Shotgun Sidearm,Auto,Pyrana Prime,False,False
+Secondary,Shotgun Sidearm,Auto-Spool,Kohmak,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Brakk,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Bronco,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Bronco Prime,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Detron,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Euphona Prime,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Kuva Brakk,False,False
+Secondary,Shotgun Sidearm,Semi-Auto,Mara Detron,False,False
+Secondary,Shotgun Sidearm,Semi-Auto / Mag Burst,Tenet Detron,False,False
+Secondary,Thrown,Active,Aegrit,False,False
+Secondary,Thrown,Active,Castanas,False,False
+Secondary,Thrown,Active,Sancti Castanas,False,False
+Secondary,Thrown,Active,Talons,False,False
+Secondary,Thrown,Auto,Cantare,False,False
+Secondary,Thrown,Auto,Coda Pox,False,False
+Secondary,Thrown,Auto,Despair,False,False
+Secondary,Thrown,Auto,Hikou,False,False
+Secondary,Thrown,Auto,Hikou Prime,False,False
+Secondary,Thrown,Auto,Kunai,False,False
+Secondary,Thrown,Auto,MK1-Kunai,False,False
+Secondary,Thrown,Auto,Pox,False,False
+Secondary,Thrown,Auto,Spira,False,False
+Secondary,Thrown,Auto,Spira Prime,False,False
+Secondary,Thrown,Auto / Semi,Fusilai,False,False
+Secondary,Thrown,Auto / Semi,Scyotid,False,False
+Secondary,Thrown,Charge,Staticor,False,False
+Secondary,Tome,Auto,Grimoire,False,False
+Melee,Melee,Assault Saw,Ghoulsaw,False,False
+Melee,Melee,Blade and Whip,Ceti Lacera,False,False
+Melee,Melee,Blade and Whip,Dorrclave,False,False
+Melee,Melee,Blade and Whip,Jat Kusar,False,False
+Melee,Melee,Blade and Whip,Lacera,False,False
+Melee,Melee,Blade and Whip,Mios,False,False
+Melee,Melee,Claws,Garuda Prime Talons,False,False
+Melee,Melee,Claws,Garuda Talons,False,False
+Melee,Melee,Claws,Keratinos,False,False
+Melee,Melee,Claws,Ripkas,False,False
+Melee,Melee,Claws,Venka,False,False
+Melee,Melee,Claws,Venka Prime,False,False
+Melee,Melee,Dagger,Ceramic Dagger,False,False
+Melee,Melee,Dagger,Dark Dagger,False,False
+Melee,Melee,Dagger,Heat Dagger,False,False
+Melee,Melee,Dagger,Innodem,False,False
+Melee,Melee,Dagger,Karyst,False,False
+Melee,Melee,Dagger,Karyst Prime,False,False
+Melee,Melee,Dagger,Rakta Dark Dagger,False,False
+Melee,Melee,Dagger,Rumblejack,False,False
+Melee,Melee,Dagger,Sheev,False,False
+Melee,Melee,Dual Daggers,Ether Daggers,False,False
+Melee,Melee,Dual Daggers,Fang,False,False
+Melee,Melee,Dual Daggers,Fang Prime,False,False
+Melee,Melee,Dual Daggers,Nepheri,False,False
+Melee,Melee,Dual Daggers,Okina,False,False
+Melee,Melee,Dual Daggers,Okina Prime,False,False
+Melee,Melee,Dual Nikanas,Sun & Moon,False,False
+Melee,Melee,Dual Swords,Dark Split-Sword (Dual Swords),False,False
+Melee,Melee,Dual Swords,Dex Dakra,False,False
+Melee,Melee,Dual Swords,Dual Cleavers,False,False
+Melee,Melee,Dual Swords,Dual Ether,False,False
+Melee,Melee,Dual Swords,Dual Heat Swords,False,False
+Melee,Melee,Dual Swords,Dual Ichor,False,False
+Melee,Melee,Dual Swords,Dual Kamas,False,False
+Melee,Melee,Dual Swords,Dual Kamas Prime,False,False
+Melee,Melee,Dual Swords,Dual Keres,False,False
+Melee,Melee,Dual Swords,Dual Keres Prime,False,False
+Melee,Melee,Dual Swords,Dual Raza,False,False
+Melee,Melee,Dual Swords,Dual Skana,False,False
+Melee,Melee,Dual Swords,Dual Viciss,False,False
+Melee,Melee,Dual Swords,Dual Zoren,False,False
+Melee,Melee,Dual Swords,Dual Zoren Prime,False,False
+Melee,Melee,Dual Swords,Nami Skyla,False,False
+Melee,Melee,Dual Swords,Nami Skyla Prime,False,False
+Melee,Melee,Dual Swords,Prisma Dual Cleavers,False,False
+Melee,Melee,Dual Swords,Twin Basolk,False,False
+Melee,Melee,Dual Swords,Twin Krohkur,False,False
+Melee,Melee,Exalted Weapon,Desert Wind,False,False
+Melee,Melee,Exalted Weapon,Desert Wind Prime,False,False
+Melee,Melee,Exalted Weapon,Diwata,False,False
+Melee,Melee,Exalted Weapon,Diwata Prime,False,False
+Melee,Melee,Exalted Weapon,Exalted Blade,False,False
+Melee,Melee,Exalted Weapon,Exalted Prime Blade,False,False
+Melee,Melee,Exalted Weapon,Exalted Umbra Blade,False,False
+Melee,Melee,Exalted Weapon,Iron Staff,False,False
+Melee,Melee,Exalted Weapon,Iron Staff Prime,False,False
+Melee,Melee,Exalted Weapon,Landslide Fists,False,False
+Melee,Melee,Exalted Weapon,Landslide Fists Prime,False,False
+Melee,Melee,Exalted Weapon,Shadow Claws,False,False
+Melee,Melee,Exalted Weapon,Shadow Claws Prime,False,False
+Melee,Melee,Exalted Weapon,Shadow Clones,False,False
+Melee,Melee,Exalted Weapon,Shadow Clones Prime,False,False
+Melee,Melee,Exalted Weapon,Shattered Lash,False,False
+Melee,Melee,Exalted Weapon,Shattered Lash Prime,False,False
+Melee,Melee,Exalted Weapon,Valkyr Prime Talons,False,False
+Melee,Melee,Exalted Weapon,Valkyr Talons,False,False
+Melee,Melee,Exalted Weapon,Whipclaw,False,False
+Melee,Melee,Exalted Weapon,Whipclaw Prime,False,False
+Melee,Melee,Fist,Ankyros,False,False
+Melee,Melee,Fist,Ankyros Prime,False,False
+Melee,Melee,Fist,Furax,False,False
+Melee,Melee,Fist,Furax Wraith,False,False
+Melee,Melee,Fist,MK1-Furax,False,False
+Melee,Melee,Fist,Ruvox,False,False
+Melee,Melee,Fist,Tekko,False,False
+Melee,Melee,Fist,Tekko Prime,False,False
+Melee,Melee,Glaive,Cerata,False,False
+Melee,Melee,Glaive,Coda Pathocyst,False,False
+Melee,Melee,Glaive,Falcor,False,False
+Melee,Melee,Glaive,Glaive Prime,False,False
+Melee,Melee,Glaive,Halikar,False,False
+Melee,Melee,Glaive,Halikar Wraith,False,False
+Melee,Melee,Glaive,Kestrel,False,False
+Melee,Melee,Glaive,Orvius,False,False
+Melee,Melee,Glaive,Pathocyst,False,False
+Melee,Melee,Glaive,Xoris,False,False
+Melee,Melee,Gunblade,Redeemer,False,False
+Melee,Melee,Gunblade,Redeemer Prime,False,False
+Melee,Melee,Gunblade,Sarpa,False,False
+Melee,Melee,Gunblade,Stropha,False,False
+Melee,Melee,Gunblade,Vastilok,False,False
+Melee,Melee,Hammer,Arca Titron,False,False
+Melee,Melee,Hammer,Coda Motovore,False,False
+Melee,Melee,Hammer,Ekhein,False,False
+Melee,Melee,Hammer,Fragor,False,False
+Melee,Melee,Hammer,Fragor Prime,False,False
+Melee,Melee,Hammer,Heliocor,False,False
+Melee,Melee,Hammer,Jat Kittag,False,False
+Melee,Melee,Hammer,Kuva Shildeg,False,False
+Melee,Melee,Hammer,Magistar,False,False
+Melee,Melee,Hammer,Sampotes,False,False
+Melee,Melee,Hammer,Sancti Magistar,False,False
+Melee,Melee,Hammer,Sibear,False,False
+Melee,Melee,Hammer,Synoid Heliocor,False,False
+Melee,Melee,Hammer,Volnus,False,False
+Melee,Melee,Hammer,Volnus Prime,False,False
+Melee,Melee,Hammer,Wolf Sledge,False,False
+Melee,Melee,Heavy Blade,Dark Split-Sword (Heavy Blade),False,False
+Melee,Melee,Heavy Blade,Galatine,False,False
+Melee,Melee,Heavy Blade,Galatine Prime,False,False
+Melee,Melee,Heavy Blade,Gram,False,False
+Melee,Melee,Heavy Blade,Gram Prime,False,False
+Melee,Melee,Heavy Blade,Masseter,False,False
+Melee,Melee,Heavy Blade,Masseter Prime,False,False
+Melee,Melee,Heavy Blade,Paracesis,False,False
+Melee,Melee,Heavy Blade,Sarofang,False,False
+Melee,Melee,Heavy Blade,Scindo,False,False
+Melee,Melee,Heavy Blade,Scindo Prime,False,False
+Melee,Melee,Heavy Blade,Tenet Exec,False,False
+Melee,Melee,Heavy Blade,Vitrica,False,False
+Melee,Melee,Heavy Blade,War,False,False
+Melee,Melee,Heavy Blade,Zenistar,False,False
+Melee,Melee,Heavy Scythe,Corufell,False,False
+Melee,Melee,Heavy Scythe,Hespar,False,False
+Melee,Melee,Heavy Scythe,Thalys,False,False
+Melee,Melee,Machete,Gazal Machete,False,False
+Melee,Melee,Machete,Kama,False,False
+Melee,Melee,Machete,Kreska,False,False
+Melee,Melee,Machete,Machete Wraith,False,False
+Melee,Melee,Machete,Nami Solo,False,False
+Melee,Melee,Machete,Prisma Machete,False,False
+Melee,Melee,Machete,Prova,False,False
+Melee,Melee,Machete,Prova Vandal,False,False
+Melee,Melee,Machete,Slaytra,False,False
+Melee,Melee,Nikana,Dex Nikana,False,False
+Melee,Melee,Nikana,Dragon Nikana,False,False
+Melee,Melee,Nikana,Nikana Prime,False,False
+Melee,Melee,Nikana,Skiajati,False,False
+Melee,Melee,Nikana,Syam,False,False
+Melee,Melee,Nunchaku,Ninkondi,False,False
+Melee,Melee,Nunchaku,Ninkondi Prime,False,False
+Melee,Melee,Nunchaku,Pulmonars,False,False
+Melee,Melee,Nunchaku,Shaku,False,False
+Melee,Melee,Polearm,Amanata,False,False
+Melee,Melee,Polearm,Cassowar,False,False
+Melee,Melee,Polearm,Edun,False,False
+Melee,Melee,Polearm,Guandao,False,False
+Melee,Melee,Polearm,Guandao Prime,False,False
+Melee,Melee,Polearm,Kesheg,False,False
+Melee,Melee,Polearm,Korumm,False,False
+Melee,Melee,Polearm,Lesion,False,False
+Melee,Melee,Polearm,Orthos,False,False
+Melee,Melee,Polearm,Orthos Prime,False,False
+Melee,Melee,Polearm,Pupacyst,False,False
+Melee,Melee,Polearm,Serro,False,False
+Melee,Melee,Polearm,Sydon,False,False
+Melee,Melee,Polearm,Tonbo,False,False
+Melee,Melee,Polearm,Vaykor Sydon,False,False
+Melee,Melee,Rapier,Destreza,False,False
+Melee,Melee,Rapier,Destreza Prime,False,False
+Melee,Melee,Rapier,Endura,False,False
+Melee,Melee,Scythe,Anku,False,False
+Melee,Melee,Scythe,Caustacyst,False,False
+Melee,Melee,Scythe,Coda Caustacyst,False,False
+Melee,Melee,Scythe,Ether Reaper,False,False
+Melee,Melee,Scythe,Harmony,False,False
+Melee,Melee,Scythe,Hate,False,False
+Melee,Melee,Scythe,Reaper Prime,False,False
+Melee,Melee,Scythe,Tenet Grigori,False,False
+Melee,Melee,Scythe,Venato,False,False
+Melee,Melee,Scythe,Venato Prime,False,False
+Melee,Melee,Sparring,Coda Hirudo,False,False
+Melee,Melee,Sparring,Hirudo,False,False
+Melee,Melee,Sparring,Kogake,False,False
+Melee,Melee,Sparring,Kogake Prime,False,False
+Melee,Melee,Sparring,Korrudo,False,False
+Melee,Melee,Sparring,Obex,False,False
+Melee,Melee,Sparring,Prisma Obex,False,False
+Melee,Melee,Staff,Amphis,False,False
+Melee,Melee,Staff,Bo,False,False
+Melee,Melee,Staff,Bo Prime,False,False
+Melee,Melee,Staff,Broken Scepter,False,False
+Melee,Melee,Staff,Cadus,False,False
+Melee,Melee,Staff,MK1-Bo,False,False
+Melee,Melee,Staff,Tipedo,False,False
+Melee,Melee,Staff,Tipedo Prime,False,False
+Melee,Melee,Sword and Shield,Ack & Brunt,False,False
+Melee,Melee,Sword and Shield,Argo & Vel,False,False
+Melee,Melee,Sword and Shield,Cobra & Crane,False,False
+Melee,Melee,Sword and Shield,Cobra & Crane Prime,False,False
+Melee,Melee,Sword and Shield,Sigma & Octantis,False,False
+Melee,Melee,Sword and Shield,Silva & Aegis,False,False
+Melee,Melee,Sword and Shield,Silva & Aegis Prime,False,False
+Melee,Melee,Sword and Shield,Tak & Lug,False,False
+Melee,Melee,Sword and Shield,Tenet Agendus,False,False
+Melee,Melee,Sword,Broken War,False,False
+Melee,Melee,Sword,Coda Mire,False,False
+Melee,Melee,Sword,Cronus,False,False
+Melee,Melee,Sword,Dakra Prime,False,False
+Melee,Melee,Sword,Dark Sword,False,False
+Melee,Melee,Sword,Ether Sword,False,False
+Melee,Melee,Sword,Heat Sword,False,False
+Melee,Melee,Sword,Jaw Sword,False,False
+Melee,Melee,Sword,Krohkur,False,False
+Melee,Melee,Sword,Mire,False,False
+Melee,Melee,Sword,Pangolin Prime,False,False
+Melee,Melee,Sword,Pangolin Sword,False,False
+Melee,Melee,Sword,Plasma Sword,False,False
+Melee,Melee,Sword,Prisma Skana,False,False
+Melee,Melee,Sword,Skana,False,False
+Melee,Melee,Sword,Skana Prime,False,False
+Melee,Melee,Tonfa,Boltace,False,False
+Melee,Melee,Tonfa,Kronen,False,False
+Melee,Melee,Tonfa,Kronen Prime,False,False
+Melee,Melee,Tonfa,Ohma,False,False
+Melee,Melee,Tonfa,Praedos,False,False
+Melee,Melee,Tonfa,Prisma Ohma,False,False
+Melee,Melee,Tonfa,Telos Boltace,False,False
+Melee,Melee,Tonfa,Tonkkatt,False,False
+Melee,Melee,Two-Handed Nikana,Azothane,False,False
+Melee,Melee,Two-Handed Nikana,Pennant,False,False
+Melee,Melee,Two-Handed Nikana,Tatsu,False,False
+Melee,Melee,Two-Handed Nikana,Tatsu Prime,False,False
+Melee,Melee,Two-Handed Nikana,Tenet Livia,False,False
+Melee,Melee,Warfan,Arum Spinosa,False,False
+Melee,Melee,Warfan,Gunsen,False,False
+Melee,Melee,Warfan,Gunsen Prime,False,False
+Melee,Melee,Warfan,Quassus,False,False
+Melee,Melee,Warfan,Quassus Prime,False,False
+Melee,Melee,Warfan,Vericres,False,False
+Melee,Melee,Whip,Atterax,False,False
+Melee,Melee,Whip,Galvacord,False,False
+Melee,Melee,Whip,Lecta,False,False
+Melee,Melee,Whip,Scoliac,False,False
+Melee,Melee,Whip,Secura Lecta,False,False
+Melee,Melee,Whip,Spinnerex,False,False
+Melee,Melee,Whip,Verdilac,False,False
+Archwing,Archgun,Auto,Dual Decurion,False,False
+Archwing,Archgun,Auto,Imperator,False,False
+Archwing,Archgun,Auto,Kuva Ayanga,False,False
+Archwing,Archgun,Auto,Kuva Grattler,False,False
+Archwing,Archgun,Auto,Prisma Dual Decurions,False,False
+Archwing,Archgun,Auto / Semi,Mausolon,False,False
+Archwing,Archgun,Auto-Burst,Cyngas,False,False
+Archwing,Archgun,Auto-Burst,Morgha,False,False
+Archwing,Archgun,Auto-Spool,Grattler,False,False
+Archwing,Archgun,Auto-Spool,Imperator Vandal,False,False
+Archwing,Archgun,Auto-Spool,Phaedra,False,False
+Archwing,Archgun,Charge,Corvas,False,False
+Archwing,Archgun,Charge,Corvas Prime,False,False
+Archwing,Archgun,Charge,Mandonel,False,False
+Archwing,Archgun,Charge,Velocitus,False,False
+Archwing,Archgun,Held,Cortege,False,False
+Archwing,Archgun,Held,Larkspur,False,False
+Archwing,Archgun,Held,Larkspur Prime,False,False
+Archwing,Archgun,Semi-Auto,Fluctus,False,False
+Archwing,Dual Pistols,Auto,Dual Decurion (Atmosphere),False,False
+Archwing,Dual Pistols,Auto,Prisma Dual Decurions (Atmosphere),False,False
+Archwing,Exalted Weapon,Auto,Arquebex,False,False
+Archwing,Launcher,Auto,Arbucep,False,False
+Archwing,Launcher,Auto,Arbucep (Atmosphere),False,False
+Archwing,Launcher,Auto,Kuva Ayanga (Atmosphere),False,False
+Archwing,Launcher,Auto,Kuva Grattler (Atmosphere),False,False
+Archwing,Launcher,Auto-Burst,Morgha (Atmosphere),False,False
+Archwing,Launcher,Auto-Spool,Grattler (Atmosphere),False,False
+Archwing,Melee,Archmelee,Agkuza,False,False
+Archwing,Melee,Archmelee,Centaur,False,False
+Archwing,Melee,Archmelee,Kaszas,False,False
+Archwing,Melee,Archmelee,Knux,False,False
+Archwing,Melee,Archmelee,Onorix,False,False
+Archwing,Melee,Archmelee,Prisma Veritux,False,False
+Archwing,Melee,Archmelee,Rathbone,False,False
+Archwing,Melee,Archmelee,Veritux,False,False
+Archwing,Melee,Exalted Weapon,Ironbride,False,False
+Archwing,Rifle,Auto,Imperator (Atmosphere),False,False
+Archwing,Rifle,Auto / Semi,Mausolon (Atmosphere),False,False
+Archwing,Rifle,Auto-Spool,Imperator Vandal (Atmosphere),False,False
+Archwing,Rifle,Auto-Spool,Phaedra (Atmosphere),False,False
+Archwing,Rifle,Burst,Cyngas (Atmosphere),False,False
+Archwing,Rifle,Charge,Velocitus (Atmosphere),False,False
+Archwing,Rifle,Held,Cortege (Atmosphere),False,False
+Archwing,Rifle,Held,Larkspur (Atmosphere),False,False
+Archwing,Rifle,Held,Larkspur Prime (Atmosphere),False,False
+Archwing,Rifle,Semi-Auto,Fluctus (Atmosphere),False,False
+Archwing,Shotgun,Charge,Corvas (Atmosphere),False,False
+Archwing,Shotgun,Charge,Corvas Prime (Atmosphere),False,False
+Archwing,Shotgun,Charge,Mandonel (Atmosphere),False,False
+Robotic,Glaive,Auto,Deconstructor,False,False
+Robotic,Glaive,Auto,Deconstructor Prime,False,False
+Robotic,Melee,Unique,Adarza Claws,False,False
+Robotic,Melee,Unique,Akaten,False,False
+Robotic,Melee,Unique,Batoten,False,False
+Robotic,Melee,Unique,Chesa Claws,False,False
+Robotic,Melee,Unique,Crescent Claws,False,False
+Robotic,Melee,Unique,Helminth Claws,False,False
+Robotic,Melee,Unique,Huras Claws,False,False
+Robotic,Melee,Unique,Lacerten,False,False
+Robotic,Melee,Unique,Medjay Claws,False,False
+Robotic,Melee,Unique,Panzer Claws,False,False
+Robotic,Melee,Unique,Pharaoh Claws,False,False
+Robotic,Melee,Unique,Raksa Claws,False,False
+Robotic,Melee,Unique,Sahasa Claws,False,False
+Robotic,Melee,Unique,Sly Claws,False,False
+Robotic,Melee,Unique,Smeeta Claws,False,False
+Robotic,Melee,Unique,Sunika Claws,False,False
+Robotic,Melee,Unique,Vasca Claws,False,False
+Robotic,Melee,Unique,Venari Claws,False,False
+Robotic,Melee,Unique,Venari Prime Claws,False,False
+Robotic,Melee,Unique,Vizier Claws,False,False
+Robotic,Pistol,Burst,Burst Laser,False,False
+Robotic,Pistol,Burst,Burst Laser Prime,False,False
+Robotic,Pistol,Burst,Prisma Burst Laser,False,False
+Robotic,Rifle,Auto,Laser Rifle,False,False
+Robotic,Rifle,Auto,Prime Laser Rifle,False,False
+Robotic,Rifle,Auto-Spool,Deth Machine Rifle,False,False
+Robotic,Rifle,Auto-Spool,Deth Machine Rifle Prime,False,False
+Robotic,Rifle,Burst,Helstrum,False,False
+Robotic,Rifle,Burst,Multron,False,False
+Robotic,Rifle,Charge,Vulcax,False,False
+Robotic,Rifle,Held,Artax,False,False
+Robotic,Rifle,Held,Tazicor,False,False
+Robotic,Rifle,Held,Verglas,False,False
+Robotic,Rifle,Held,Verglas Prime,False,False
+Robotic,Rifle,Semi,Cryotra,False,False
+Robotic,Rifle,Semi-Auto,Stinger,False,False
+Robotic,Shotgun,Auto,Sweeper,False,False
+Robotic,Shotgun,Auto,Sweeper Prime,False,False
+Robotic,Sniper Rifle,Auto,Vulklok,False,False
+Modular,Amp,Auto,Rahn Prism,False,False
+Modular,Amp,Burst,Cantic Prism,False,False
+Modular,Amp,Burst,Exard Scaffold,False,False
+Modular,Amp,Burst,Granmu Prism,False,False
+Modular,Amp,Charge,Pencha Scaffold,False,False
+Modular,Amp,Held,Klamora Prism,False,False
+Modular,Amp,Held,Klebrik Scaffold,False,False
+Modular,Amp,Held,Lega Prism,False,False
+Modular,Amp,Held,Mote Amp,False,False
+Modular,Amp,Semi-Auto,Dissic Scaffold,False,False
+Modular,Amp,Semi-Auto,Phahd Scaffold,False,False
+Modular,Amp,Semi-Auto,Propa Scaffold,False,False
+Modular,Amp,Semi-Auto,Raplak Prism,False,False
+Modular,Amp,Semi-Auto,Shraksun Scaffold,False,False
+Modular,Amp,Semi-Auto,Shwaak Prism,False,False
+Modular,Amp,Semi-Auto,Sirocco,False,False
+Modular,Launcher,Charge,Tombfinger (Primary),False,False
+Modular,Melee,Zaw Dagger / Staff,Balla,False,False
+Modular,Melee,Zaw Machete / Hammer,Rabvee,False,False
+Modular,Melee,Zaw Machete / Polearm,Cyath,False,False
+Modular,Melee,Zaw Machete / Polearm,Kronsh,False,False
+Modular,Melee,Zaw Nikana / Staff,Sepfahn,False,False
+Modular,Melee,Zaw Rapier / Polearm,Dehtat,False,False
+Modular,Melee,Zaw Rapier / Polearm,Plague Kripath,False,False
+Modular,Melee,Zaw Scythe / Heavy Blade,Dokrahm,False,False
+Modular,Melee,Zaw Scythe / Staff,Plague Keewar,False,False
+Modular,Melee,Zaw Sword / Polearm,Mewan,False,False
+Modular,Melee,Zaw Sword / Staff,Ooltha,False,False
+Modular,Pistol,Auto,Rattleguts (Secondary),False,False
+Modular,Pistol,Held,Gaze (Secondary),False,False
+Modular,Pistol,Held,Vermisplicer (Secondary),False,False
+Modular,Pistol,Semi-Auto,Catchmoon (Secondary),False,False
+Modular,Pistol,Semi-Auto,Sporelacer (Secondary),False,False
+Modular,Pistol,Semi-Auto,Tombfinger (Secondary),False,False
+Modular,Rifle,Auto,Rattleguts (Primary),False,False
+Modular,Rifle,Held,Gaze (Primary),False,False
+Modular,Rifle,Held,Vermisplicer (Primary),False,False
+Modular,Shotgun,Auto,Catchmoon (Primary),False,False
+Modular,Shotgun,Auto,Sporelacer (Primary),False,False
